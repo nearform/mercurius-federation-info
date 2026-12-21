@@ -52,7 +52,7 @@
     "mercurius": "^16.5.0",
     "prettier": "^3.0.3",
     "sinon": "^22.0.0",
-    "tstyche": "^7.1.0",
+    "tstyche": "^8.0.0",
     "typescript": "^7.0.2"
   },
   "lint-staged": {
